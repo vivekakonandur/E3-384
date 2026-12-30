@@ -2,11 +2,11 @@
 layout: default
 ---
 
-[Announcements](#announcements) · [Schedule](#schedule) · [Assignments](#assignments) · [Project](#project) · [Evaluation](#evaluation) · [Materials](#materials)
+[Announcements](#announcements) · [Schedule](#schedule-tentative) · [Assignments](#assignments) · [Project](#project) · [Evaluation](#evaluation-tentative) · [Materials](#materials)
 
 ## Announcements
 
-- Welcome to E3 384. The first class is on 11/Jan/2027 at 12noon in CR-137 (Ground Floor, ESE, IISc).
+- Welcome to E3 384. The first class is on Monday, 11 January 2027, at 12:00 noon in CR-137 (Ground Floor, ESE, IISc).
 
 ## Course information
 
@@ -28,7 +28,7 @@ By the end of the course, you will be able to:
 - Break down the energy of a digital block and find its minimum-energy operating point.
 - Design and verify logic that works at near-threshold and subthreshold supply voltages under process, voltage, and temperature variation.
 - Choose and size the right power-management technique (body bias, voltage and frequency scaling, clock and power gating) for a given workload.
-- Plan the test and characterization of a low-voltage design, including Vmin and energy measurement.
+- Plan the test and characterisation of a low-voltage design, including Vmin and energy measurement.
 
 ## Schedule (tentative)
 
@@ -38,14 +38,14 @@ By the end of the course, you will be able to:
 | 2 | **SRAM fundamentals.** 6T, 8T and 10T cells; read, hold and write margins; statistical yield | |
 | 3 | **Low-voltage SRAM.** Read and write assist techniques; Vmin limits; read-decoupled cells | A1 due; A2 released; project briefs released |
 | 4 | **SRAM periphery, leakage and retention.** Sensing and bitline leakage; data-retention voltage; sleep and retention modes | Teams and briefs fixed |
-| 5 | **DRAM.** 1T1C operation; sensing; retention and refresh energy; low-voltage DRAM; 3D stacking and high-bandwidth memory | A2 due |
-| 6 | **Embedded DRAM, CAM and memory test.** Gain cells; CAM and TCAM; memory test, repair and error correction | Midterm exam; project proposal due |
+| 5 | **DRAM.** 1T1C operation; sensing; retention and refresh energy; low-voltage DRAM; 3D stacking and high-bandwidth memory | Midterm exam; A2 due |
+| 6 | **Embedded DRAM, CAM and memory test.** Gain cells; CAM and TCAM; memory test, repair and error correction | Project proposal due |
 | 7 | **Energy fundamentals and technology.** Switching, short-circuit and leakage energy; energy-delay metrics; minimum-energy point; variation and ageing | A3 released |
 | 8 | **Subthreshold and near-threshold logic I.** Device behaviour below and near threshold; gate sizing; minimum-energy design | |
 | 9 | **Near-threshold logic II.** Delay variability and statistical timing; low-voltage library characterisation; level shifters; multi-voltage design | A3 due; A4 released; project midpoint review |
 | 10 | **Adaptive techniques.** Dynamic and adaptive voltage and frequency scaling; timing-error detection and correction; on-chip monitors; body biasing in brief | |
 | 11 | **Power management.** Power gating and retention flops; clock gating; power domains and isolation | A4 due |
-| 12 | **Compute-in-memory.** Principle and taxonomy; current, charge and time-domain schemes; digital compute-in-memory; readout circuits | Draft paper due |
+| 12 | **Compute-in-memory.** Principle and taxonomy; current, charge and time-domain schemes; digital compute-in-memory; readout circuits | Draft report due |
 | 13 | **Implementation, test and characterisation.** Switching-activity optimisation; interconnect and clock-network energy; low-voltage test; shmoo and energy measurement | Peer reviews due |
 | 14 | **Project presentations.** | Final paper and design files due |
 
@@ -99,7 +99,7 @@ Project themes:
 |-----------|--------|------|
 | Course project | 45% | Proposal (5%) week 6, midpoint (10%) week 9, final paper and talk (30%) week 14 |
 | Assignments A1 to A4 | 20% | 5% each; due weeks 3, 5, 9, 11 |
-| Midterm exam | 20% | Week 6; covers the memory module, weeks 1 to 5 |
+| Midterm exam | 20% | Week 5; covers the memory module |
 | Peer review papers | 15% | Week 13 |
 
 ## Materials
