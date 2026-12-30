@@ -1,0 +1,21 @@
+# ---------------------------------------------------------------
+# Site settings for the E3 384 course page.
+# Edit the text after each colon. Keep the indentation as it is.
+# ---------------------------------------------------------------
+
+title: Advanced Topics in Energy-Efficient Digital Systems
+course_code: E3 384 (2:1)
+term: January 2027 term
+instructor: Viveka Konandur Rajanna
+affiliation: Department of Electronic Systems Engineering, Indian Institute of Science
+email: krviveka@iisc.ac.in
+lab_url: https://labs.dese.iisc.ac.in/viveka/
+
+# Look of the page. Choose one of: classic, modern, technical
+style: modern
+
+# --- No need to change anything below this line ---
+timezone: Asia/Kolkata
+markdown: kramdown
+exclude:
+  - README.md
