@@ -53,7 +53,7 @@ The midterm is tentatively on 10 or 11 February 2027. The date will be confirmed
 
 ## Assignments
 
-Four simulation assignments on Virtuoso and Spectre with GPDK45. Each runs for two weeks and feeds into the project.
+Four simulation assignments on Cadence Virtuoso and Spectre. Each runs for two weeks and feeds into the project.
 
 | No. | Topic | Released | Due |
 |-----|-------|----------|-----|
@@ -67,7 +67,7 @@ Submission instructions and the late policy: TBA.
 
 ## Project
 
-The project will be done in teams of two, each working on one research brief. Each brief states a baseline from the literature, a gap, and target figures of merit.
+The project will be done in teams of two. More details to follow soon.
 
 <!--
 Teams of two take one research brief and write a 6-page paper in IEEE conference format (five pages of content, one page of references) based on GPDK45 results. Each brief states a baseline from the literature, a gap, and target figures of merit. The strongest papers will be revised after the course for submission to ISCAS 2028.
