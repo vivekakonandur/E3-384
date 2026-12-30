@@ -6,32 +6,31 @@ layout: default
 
 ## Announcements
 
-- **TBA:** Welcome to E3 384. The first class is on TBA at TBA in TBA.
+- Welcome to E3 384. The first class is on 11/Jan/2027 at 12noon in CR-137 (Ground Floor, ESE, IISc).
 
 ## Course information
 
 - **Instructor:** Viveka Konandur Rajanna ([krviveka@iisc.ac.in](mailto:krviveka@iisc.ac.in))
 - **Class timings:** Monday and Wednesday, 12:00 to 1:00 pm (may change; see Announcements)
-- **Venue:** TBA
-- **Office hours:** TBA
-- **Teaching team:** TBA
+- **Venue:** CR-137 (Ground Floor, ESE, IISc)
+- **Office hours:** TBA (Schedule being finalized)
+- **Teaching team:** Soumya
 - **Prerequisite:** E0 284 Digital VLSI Circuits, or equivalent
-- **Tools:** Cadence Virtuoso and Spectre on GPDK45
 
 ## About the course
 
-E3 384 is the advanced follow-on to Digital VLSI Circuits. The first six weeks cover memory design: SRAM, DRAM, embedded DRAM and content-addressable memory. The remaining weeks cover energy-efficient logic and system methods, from near-threshold design to power management and compute-in-memory. A Cadence project on GPDK45 runs through the term and ends in a conference-format paper. There is no final exam.
+E3 384 is the advanced follow-on to E0 284 (2:1): Digital VLSI Circuits. The first six weeks cover memory design: SRAM, DRAM, embedded DRAM, and content-addressable memory. The remaining weeks cover energy-efficient logic and system methods, from near-threshold design to power management and compute-in-memory. A Cadence project on GPDK45 runs through the term and ends in a presentation and report. There is **no final exam**.
 
-By the end of the course you will be able to:
+By the end of the course, you will be able to:
 
 - Design an SRAM cell and its assist circuits for a target minimum operating voltage, and quantify yield with Monte Carlo analysis.
-- Compare SRAM, DRAM and gain-cell embedded DRAM on energy, retention, density and refresh cost for a given application.
-- Break down the energy of a digital block into switching, short-circuit and leakage parts, and find its minimum-energy operating point.
-- Design and verify logic that works at near-threshold and subthreshold supply voltages under process, voltage and temperature variation.
+- Compare SRAM, DRAM, and gain-cell embedded DRAM on energy, retention, density, and refresh cost for a given application.
+- Break down the energy of a digital block and find its minimum-energy operating point.
+- Design and verify logic that works at near-threshold and subthreshold supply voltages under process, voltage, and temperature variation.
 - Choose and size the right power-management technique (body bias, voltage and frequency scaling, clock and power gating) for a given workload.
-- Plan the test and characterisation of a low-voltage design, including Vmin and energy measurement.
+- Plan the test and characterization of a low-voltage design, including Vmin and energy measurement.
 
-## Schedule
+## Schedule (tentative)
 
 | Week | Topic | Due and events |
 |------|-------|----------------|
@@ -65,6 +64,7 @@ Four simulation assignments on Virtuoso and Spectre with GPDK45. Each runs for t
 
 Submission instructions and the late policy: TBA.
 
+<!--
 ## Project
 
 Teams of two take one research brief and write a 6-page paper in IEEE conference format (five pages of content, one page of references) based on GPDK45 results. Each brief states a baseline from the literature, a gap, and target figures of merit. The strongest papers will be revised after the course for submission to ISCAS 2028.
@@ -89,20 +89,17 @@ Project themes:
 | 12 | Draft paper |
 | 13 | Peer reviews: each student reviews two draft papers |
 | 14 | Talk, final paper and design files |
-
-## Evaluation
+-->
+## Evaluation (tentative)
 
 | Component | Weight | When |
 |-----------|--------|------|
 | Course project | 45% | Proposal (5%) week 6, midpoint (10%) week 9, final paper and talk (30%) week 14 |
 | Assignments A1 to A4 | 20% | 5% each; due weeks 3, 5, 9, 11 |
 | Midterm exam | 20% | Week 6; covers the memory module, weeks 1 to 5 |
-| Peer review of two draft papers | 15% | Week 13 |
+| Peer review papers | 15% | Week 13 |
 
 ## Materials
 
-Slides and notes will be posted here after each lecture.
-
-| Lecture | Topic | Files |
-|---------|-------|-------|
-| 1 | Memory overview and primer | To be posted |
+Slides and notes will be posted on Teams.
+You will be added to the course's Microsoft Teams after SAP approval.
