@@ -64,9 +64,12 @@ Four simulation assignments on Virtuoso and Spectre with GPDK45. Each runs for t
 
 Submission instructions and the late policy: TBA.
 
-<!--
+
 ## Project
 
+The project will be done in teams of two, each working on one research brief. Each brief states a baseline from the literature, a gap, and target figures of merit.
+
+<!--
 Teams of two take one research brief and write a 6-page paper in IEEE conference format (five pages of content, one page of references) based on GPDK45 results. Each brief states a baseline from the literature, a gap, and target figures of merit. The strongest papers will be revised after the course for submission to ISCAS 2028.
 
 Project themes:
