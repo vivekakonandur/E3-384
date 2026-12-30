@@ -3,6 +3,7 @@
    Colours and fonts for each look are set in the blocks just below. */
 
 :root {
+  color-scheme: light;   /* always light, even if the device is in dark mode */
   --bg: #ffffff;
   --fg: #1f2328;
   --muted: #646b73;
@@ -40,26 +41,14 @@
   --font-head: var(--font-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root, .style-modern {
-    --bg: #14161a; --fg: #e4e6ea; --muted: #9aa1aa; --rule: #2c3038; --tint: #1c1f25; --accent: #8fa8ff;
-  }
-  .style-classic {
-    --bg: #171614; --fg: #e8e4dc; --muted: #a39d92; --rule: #33302b; --tint: #1f1e1b; --accent: #e0a08f;
-  }
-  .style-technical {
-    --bg: #111111; --fg: #e6e6e6; --muted: #9a9a9a; --rule: #303030; --tint: #1a1a1a; --accent: #6fcfa9;
-  }
-}
-
 * { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0 auto;
-  padding: 2.5rem 1.25rem 3rem;
-  max-width: 46rem;
+  padding: 2.5rem 2rem 3rem;
+  max-width: 62rem;   /* page width on a desktop; phones use the full screen */
   background: var(--bg);
   color: var(--fg);
   font-family: var(--font-body);
