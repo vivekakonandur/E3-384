@@ -3,7 +3,7 @@
    Colours and fonts for each look are set in the blocks just below. */
 
 :root {
-  color-scheme: light;   /* always light, even if the device is in dark mode */
+  color-scheme: light dark;   /* follows the device: light or dark mode */
   --bg: #ffffff;
   --fg: #1f2328;
   --muted: #646b73;
@@ -39,6 +39,21 @@
   --tint: #f4f4f4;
   --accent: #0b6e4f;
   --font-head: var(--font-mono);
+}
+
+/* Dark colours, used automatically when the device is in dark mode.
+   To keep the page light for everyone, delete this whole block and
+   change "color-scheme: light dark" above to "color-scheme: light". */
+@media (prefers-color-scheme: dark) {
+  :root, .style-modern {
+    --bg: #14161a; --fg: #e4e6ea; --muted: #9aa1aa; --rule: #2c3038; --tint: #1c1f25; --accent: #8fa8ff;
+  }
+  .style-classic {
+    --bg: #171614; --fg: #e8e4dc; --muted: #a39d92; --rule: #33302b; --tint: #1f1e1b; --accent: #e0a08f;
+  }
+  .style-technical {
+    --bg: #111111; --fg: #e6e6e6; --muted: #9a9a9a; --rule: #303030; --tint: #1a1a1a; --accent: #6fcfa9;
+  }
 }
 
 * { box-sizing: border-box; }
