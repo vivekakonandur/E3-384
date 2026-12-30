@@ -11,9 +11,9 @@ layout: default
 ## Course information
 
 - **Instructor:** Viveka Konandur Rajanna ([krviveka@iisc.ac.in](mailto:krviveka@iisc.ac.in))
-- **Class timings:** Monday and Wednesday, 12:00 to 1:00 pm (may change; see Announcements)
+- **Class timings:** Monday and Wednesday, 12:00 to 1:00 pm (may change)
 - **Venue:** CR-137 (Ground Floor, ESE, IISc)
-- **Office hours:** TBA (Schedule being finalized)
+- **Office hours:** TBA (Schedule will be finalized based on student convenience)
 - **Teaching team:** Viveka, Soumya
 - **Prerequisite:** E0 284 Digital VLSI Circuits, or equivalent
 
@@ -49,7 +49,7 @@ By the end of the course, you will be able to:
 | 13 | **Implementation, test and characterisation.** Switching-activity optimisation; interconnect and clock-network energy; low-voltage test; shmoo and energy measurement | Peer reviews due |
 | 14 | **Project presentations.** | Final paper and design files due |
 
-The midterm is tentatively on 10 or 11 February 2027. The date will be confirmed in Announcements.
+The midterm is tentatively on 10th February 2027.
 
 ## Assignments
 
