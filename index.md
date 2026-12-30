@@ -14,12 +14,12 @@ layout: default
 - **Class timings:** Monday and Wednesday, 12:00 to 1:00 pm (may change; see Announcements)
 - **Venue:** CR-137 (Ground Floor, ESE, IISc)
 - **Office hours:** TBA (Schedule being finalized)
-- **Teaching team:** Soumya
+- **Teaching team:** Viveka, Soumya
 - **Prerequisite:** E0 284 Digital VLSI Circuits, or equivalent
 
 ## About the course
 
-E3 384 is the advanced follow-on to E0 284 (2:1): Digital VLSI Circuits. The first six weeks cover memory design: SRAM, DRAM, embedded DRAM, and content-addressable memory. The remaining weeks cover energy-efficient logic and system methods, from near-threshold design to power management and compute-in-memory. A Cadence project on GPDK45 runs through the term and ends in a presentation and report. There is **no final exam**.
+E3 384 is the advanced follow-on to E0 284 (2:1): Digital VLSI Circuits. The first six weeks cover memory design: SRAM, DRAM, embedded DRAM, and content-addressable memory. The remaining weeks cover energy-efficient logic and system methods, from near-threshold design to power management and compute-in-memory. A course project runs through the term and ends in a presentation and report. There is **no final exam**.
 
 By the end of the course, you will be able to:
 
